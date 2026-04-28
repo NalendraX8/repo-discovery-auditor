@@ -73,4 +73,4 @@ repo-discovery-auditor/
 
 ## License
 
-No license has been specified yet. Add a license before publishing this for broader reuse.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
